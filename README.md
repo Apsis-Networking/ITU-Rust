@@ -51,3 +51,8 @@ cargo clippy --all-targets -- -D warnings
 cargo fmt --all -- --check
 RUSTDOCFLAGS="-D warnings" cargo doc --no-deps
 ```
+
+## Contributing
+
+Target `develop` with pull requests. The minimum
+supported Rust version is 1.92. Use the pinned toolchain for local checks.
