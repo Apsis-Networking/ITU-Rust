@@ -56,3 +56,9 @@ RUSTDOCFLAGS="-D warnings" cargo doc --no-deps
 
 Target `develop` with pull requests. The minimum
 supported Rust version is 1.92. Use the pinned toolchain for local checks.
+
+## License
+
+Use ITU-Rust under either the [MIT License](LICENSE) or the
+[Apache License, Version 2.0](LICENSE-APACHE), at your option.
+Third-party data and upstream notices retain their applicable terms.
