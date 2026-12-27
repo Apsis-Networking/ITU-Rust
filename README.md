@@ -1,7 +1,7 @@
 # ITU-Rust
 
 Pure-Rust implementation of the ITU-R atmospheric propagation models used by
-[Apogee](https://github.com/jariassuarez/Apogee). It is a line-by-line port of
+[Apogee](https://github.com/Apsis-Networking/Apogee). It is a line-by-line port of
 the default model chain of [ITU-Rpy (`itur`) 0.4.0](https://github.com/inigodelportillo/ITU-Rpy):
 
 - ITU-R P.618-13 slant-path total attenuation (rain, gases, clouds, scintillation)
